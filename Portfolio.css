@@ -1,0 +1,142 @@
+/* Global */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+}
+
+/* Section layout */
+.section {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Headings */
+.section h2 {
+  font-size: 30px;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  border-left: 6px solid #2563eb;
+  padding-left: 15px;
+}
+
+/* About text */
+.section p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #374151;
+}
+
+/* Cards */
+.card {
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Skills grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.skill {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* Resume link */
+.resume-link {
+  display: inline-block;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.resume-link:hover {
+  opacity: 0.9;
+}
+
+/* Contact form */
+form {
+  max-width: 600px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  font-size: 14px;
+}
+
+form button {
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+form button:hover {
+  opacity: 0.9;
+}
+
+/* Success message */
+.success {
+  color: #16a34a;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section {
+    padding: 25px;
+    margin: 30px 15px;
+  }
+
+  .section h2 {
+    font-size: 24px;
+  }
+}
